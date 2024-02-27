@@ -1,1 +1,1 @@
-Welcome to the pre-assessment -cum- wiki!
+Welcome to the pre-assessment wiki!
